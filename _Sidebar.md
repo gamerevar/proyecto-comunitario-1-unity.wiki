@@ -9,9 +9,6 @@
 
 # Programación
 
-1. Sistema de archivos
-2. Estructura de las escenas
-
 # Arte
 
 # Audio
