@@ -16,7 +16,7 @@
 
 3. En la solapa __URL__ pegá el path del repositorio y hacé click en **clone**:
 
-![](https://i.imgur.com/MsE7IzP.gif)
+![](https://i.ibb.co/SJrF8h2/Nj-BXe-H0-Xu-Z.gif)
 
 4. Luego desde **Unity** tenés que seleccionar el archivo **Assets/MainScene.unity** para importarlo:
 
