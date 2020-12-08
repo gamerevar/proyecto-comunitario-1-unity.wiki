@@ -6,3 +6,12 @@
 4. [Discord](https://github.com/gamerevar/proyecto-comunitario-1-unity/wiki/Discord)
 5. [Workflows](https://github.com/gamerevar/proyecto-comunitario-1-unity/wiki/Workflows)
 6. [Guías](https://github.com/gamerevar/proyecto-comunitario-1-unity/wiki/Guias)
+
+# Programación
+
+1. Sistema de archivos
+2. Estructura de las escenas
+
+# Arte
+
+# Audio
