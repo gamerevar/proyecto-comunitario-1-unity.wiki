@@ -17,7 +17,7 @@ Formato de los comandos: ```<comando> <títutlo> <descripción>```
 
 ## Roles y comandos habilitados:
 
-* __Proyecto Comunitario Unity__: `permite interactuar en el canal #general e #ideas`
+* __Proyecto Comunitario Unity__: `permite interactuar en el canal #general`
 
     ### Leads
     * __Lead Unity__:
