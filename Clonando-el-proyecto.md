@@ -18,8 +18,8 @@
 
 ![](https://i.imgur.com/MsE7IzP.gif)
 
-4. Luego desde **Unity** tenés que seleccionar el archivo **project.unity** para importarlo:
+4. Luego desde **Unity** tenés que seleccionar el archivo **Assets/MainScene.unity** para importarlo:
 
-![](https://i.imgur.com/UzVFsbm.png)
+![](https://i.ibb.co/PFNTgk4/7z-FM-eh-MBGBZt-IP.png)
 
 ### Ya podés comenzar!
