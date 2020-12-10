@@ -36,9 +36,7 @@ _GitHub_ provee una herramienta muy similar al formato de un _foro_ llamado **Di
 
 ![](https://i.ibb.co/vHWmDr4/firefox-8wq-WKk5-Lwe.png)
 
-Podés abrir una discusión acerca de lo que quieras. Hay diferentes categorías y formatos. Si no encontrás el que precisás, podes **abrir un issue** solicitando un nuevo **feature**.
-
-Considerá esta sección como un lugar para expandir sobre aquello que quieras preguntar, sugerir o comunicar.
+Podés abrir una discusión acerca de lo que quieras. Hay diferentes categorías y formatos. Considerá esta sección como un lugar para expandir sobre aquello que quieras preguntar, sugerir o comunicar.
 
 ## Issues
 
@@ -50,7 +48,7 @@ Utilizá esta herramienta para reportar bugs, para solicitar nuevos features o p
 
 Cuando crees un nuevo _issue_ se te van a presentar plantilla preestalecidas, asegurate de elegir la correcta.
 
-Utilizá las [**discusiones**](https://github.com/gamerevar/proyecto-comunitario-1-unity/discussions) si necesitás explayarte con más detalle acerca de in issue. Estos deben ser concisos para mantener una buena organización del proyecto.
+Utilizá las [**discusiones**](https://github.com/gamerevar/proyecto-comunitario-1-gd/discussions) si necesitás explayarte con más detalle acerca de in issue. Estos deben ser concisos para mantener una buena organización del proyecto.
 
 ### Bugs
 
