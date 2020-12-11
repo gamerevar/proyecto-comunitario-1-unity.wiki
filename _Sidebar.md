@@ -7,8 +7,12 @@
 5. [Workflows](https://github.com/gamerevar/proyecto-comunitario-1-unity/wiki/Workflows)
 6. [Guías](https://github.com/gamerevar/proyecto-comunitario-1-unity/wiki/Guias)
 
-# Programación
+## Generalidades:
 
-# Arte
+1. [Sistema de archivos](https://github.com/gamerevar/proyecto-comunitario-1-unity/wiki/Sistema-de-archivos)
 
-# Audio
+## Programación
+
+## Arte
+
+## Audio
