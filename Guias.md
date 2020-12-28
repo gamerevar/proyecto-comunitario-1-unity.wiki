@@ -4,6 +4,8 @@ Tratá de seleccionar las tareas en las que te sientas cómodo y/o seguro. Si lo
 
 Antes de comenzar a realizar una tarea, es buena costumbre **discutirla primero** con tu _lead_ o el resto del equipo para ver cúal es la mejor manera de llevarla a cabo e integrarla al proyecto. Tampoco olvides **mantener a tu equipo actualizado** con lo que estás haciendo para evitar contratiempos.
 
+Consultá el **Game Design Document** en el _deck_ de _Codecks_ de tu proyecto ya que este tiene toda la información actualizada acerca de las mecánicas del juego y cómo deben ser implementadas.
+
 # Qué podes y qúe no
 
 - No actualices la versión del engine.
