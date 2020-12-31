@@ -41,7 +41,7 @@ También estarán publicadas en **Codecks** con el **link al issue**:
 ![](https://i.imgur.com/wGyltRs.gif)
 
 * _Desde un _issue_ también podés vincularlo a un _pull request_. Elegí el método que más cómodo te sea, los pasos iguales._
-* También en posible vincular un _pull request_ a un _issue_ [manualmente](https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue).
+* También es posible vincular un _pull request_ a un _issue_ [manualmente](https://docs.github.com/en/free-pro-team@latest/github/managing-your-work-on-github/linking-a-pull-request-to-an-issue).
 
 9. Después de crear el pull request, el mismo será **asignado automáticamente** a un _lead_, quien será el encargado de revisar el código y solitar cambios, descartarlos o añadirlos al master:
 
