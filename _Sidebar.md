@@ -17,4 +17,6 @@
 
 ## Arte
 
+1. [Especificaciones](https://github.com/gamerevar/proyecto-comunitario-1-unity/wiki/Especificaciones)
+
 ## Audio
