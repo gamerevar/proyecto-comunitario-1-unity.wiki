@@ -2,15 +2,9 @@ _(esta sección aún se encuentra en construcción)_
 
 En esta sección se describirán los workflows para los _leads_ en cuánto a cómo ir manejando o resolviendo ciertos temas.
 
-## Cómo crear tareas en Codecks
-
-Para crear tareas se debe armar un [issue](https://github.com/gamerevar/proyecto-comunitario-1-gd/issues) en la categoría **Codecks** llenando toda la información requerida por la plantilla. Una vez creado el _issue_ el mismo será revisado y aprobado y por último la tarea será creada. 
-
-Si es algo urgente o por motivos de celeridad, en el caso de que un admin esté presente, es válido que envíen por DM directamente las tareas a crear y omitir los issues, aunque **no es lo ideal**.
-
 ## Cómo trabajar las decisiones
 
-**Discord** es cómodo y dinámico para hablar sobre el desarrollo del proyecto, los planes y discutir ideas, pero luego estas quedan sólo en la cabeza de quienes participaron de esa discusión y dejando al resto sin información valiosa. Cada vez que se tome una decisión que va a alterar al juego de forma permanente, es necesario actualizar el **Game Design Document** con ella, ya que es la fuente de consulta y sobre la que se va a basar el trabajo del resto de las áreas.
+**Discord** es cómodo y dinámico para hablar sobre el desarrollo del proyecto, los planes y discutir ideas; pero luego estas quedan sólo en la cabeza de quienes participaron de esa discusión y dejan al resto sin información valiosa. Cada vez que se tome una decisión que va a alterar al juego de forma permanente, es necesario actualizar el **Game Design Document** ya que es la fuente de consulta y sobre la que se va a basar el trabajo del resto de las áreas. Cuándo se necesite actualizar este documento es importante crear un **issue** solicitando agregar dicha información.
 
 ## Discutir temas que necesitan un seguimiento
 
