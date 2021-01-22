@@ -13,6 +13,8 @@
 
 ## Programación
 
+1. [Guías y estilos de código](https://github.com/gamerevar/proyecto-comunitario-1-unity/wiki/Gu%C3%ADas-y-estilo-de-c%C3%B3digo)
+
 ## Arte
 
 ## Audio
